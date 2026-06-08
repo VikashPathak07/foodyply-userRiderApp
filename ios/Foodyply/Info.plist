@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Foodyply</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<false/>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Foodyply uses your location to provide real-time delivery tracking even when the app is in the background.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>Foodyply needs continuous location access for accurate delivery tracking.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Foodyply uses your location to show nearby restaurants and delivery options.</string>
+	<key>RCTNewArchEnabled</key>
+	<true/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>LeagueSpartan-Medium.ttf</string>
+		<string>LeagueSpartan-Regular.ttf</string>
+		<string>LeagueSpartan-SemiBold.ttf</string>
+		<string>LeagueSpartan-Bold.ttf</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+
+	<false/>
+<!-- URL Types -->
+<key>CFBundleURLTypes</key>
+<array>
+
+	<!-- Google -->
+	<dict>
+		<key>CFBundleTypeRole</key>
+		<string>Editor</string>
+
+		<key>CFBundleURLSchemes</key>
+		<array>
+			<string>com.googleusercontent.apps.720080454964-0ag2u5ig516cgs8g56vgb17a5co2mb58</string>
+		</array>
+	</dict>
+
+	<!-- Facebook -->
+	<dict>
+		<key>CFBundleURLSchemes</key>
+		<array>
+			<string>fb978232395164318</string>
+		</array>
+	</dict>
+
+</array>
+
+<!-- Facebook -->
+<key>FacebookAppID</key>
+<string>978232395164318</string>
+
+<key>FacebookClientToken</key>
+<string>66c562bee97c63351d24181a2d442e5c</string>
+
+<key>FacebookDisplayName</key>
+<string>Foodyply</string>
+
+<key>LSApplicationQueriesSchemes</key>
+<array>
+	<string>fbapi</string>
+	<string>fb-messenger-share-api</string>
+</array>
+
+</dict>
+</plist>

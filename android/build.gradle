@@ -1,0 +1,27 @@
+buildscript {
+    ext {
+        buildToolsVersion = "36.0.0"
+        minSdkVersion = 24
+        compileSdkVersion = 36
+        targetSdkVersion = 36
+        ndkVersion = "27.1.12297006"
+   
+        kotlinVersion = "2.1.20"
+        googlePlayServicesVersion = "21.3.0"
+        playServicesVersion = googlePlayServicesVersion
+        playServicesLocationVersion = googlePlayServicesVersion
+    }
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://www.jitpack.io' } // ✅ add here
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle")
+        classpath("com.facebook.react:react-native-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+        classpath ("com.google.gms:google-services:4.4.3")
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"
